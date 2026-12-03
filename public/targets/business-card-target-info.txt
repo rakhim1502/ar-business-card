@@ -1,0 +1,4 @@
+Starter print template: business-card-target.png
+The QR inside this static preview points to https://example.com/ar and is only a placeholder.
+For a real deployment, open /qr and export the live card PNG after setting your domain/profile.
+Compile that exported PNG into business-card.mind via /target-compiler.
